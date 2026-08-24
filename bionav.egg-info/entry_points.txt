@@ -1,0 +1,2 @@
+[console_scripts]
+bionav = bionav.cli:app
